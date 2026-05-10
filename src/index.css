@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-elevated: #f8f9fb;
+    --color-border: rgba(16, 35, 75, 0.08);
+    --color-primary: #1677ff;
+    --color-main: #0f1730;
+    --color-muted: #667085;
+    --color-dim: #98a2b3;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .dark {
+    --color-bg: #090c14;
+    --color-surface: #121826;
+    --color-elevated: #1a2235;
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-primary: #3b82f6;
+    --color-main: #f8fafc;
+    --color-muted: #94a3b8;
+    --color-dim: #64748b;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-main);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  overscroll-behavior: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+.app-shell {
+  min-height: 100%;
+  background-color: var(--color-bg);
+}
+
+.mobile-frame {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 100dvh;
+  margin: 0 auto;
+  overflow: hidden;
+  padding-top: var(--safe-top);
+  background-color: var(--color-bg);
+}
+
+@media (min-width: 431px) {
+  .mobile-frame {
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.screen-scroll {
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.screen-scroll::-webkit-scrollbar,
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.tap-target {
+  transition: transform 140ms ease, background 140ms ease, box-shadow 140ms ease, color 140ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tap-target:active {
+  transform: scale(0.97);
+}
+
+.gradient-spotlight {
+  background: radial-gradient(circle at 50% 34%, rgba(22, 119, 255, 0.06) 0%, transparent 50%);
+}
+
+.pb-nav {
+  padding-bottom: calc(88px + var(--safe-bottom));
+}
+
+.nav-safe {
+  padding-bottom: calc(10px + var(--safe-bottom));
+}

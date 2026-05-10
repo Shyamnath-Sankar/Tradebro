@@ -1,0 +1,16 @@
+- main [ref=e3]:
+  - generic [ref=e17]:
+    - img [ref=e18]
+    - generic [ref=e22]:
+      - img "tradebro candlestick logo" [ref=e23]
+      - heading "Welcome to tradebro" [level=1] [ref=e28]
+      - paragraph [ref=e29]: AI-powered chart analysis for smarter trading decisions
+      - generic [ref=e32]: Sign in to continue
+      - button "Continue with Google" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - generic [ref=e40]: Continue with Google
+      - paragraph [ref=e41]: By continuing you agree to Terms and Privacy Policy
+      - generic [ref=e42]:
+        - generic [ref=e43]: Chart Scan
+        - generic [ref=e44]: AI Analysis
+        - generic [ref=e45]: Signals

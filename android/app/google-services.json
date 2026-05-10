@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "717468700039",
+    "project_id": "tradebro-a23fb",
+    "storage_bucket": "tradebro-a23fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717468700039:android:55b81b5bbcc6f067165722",
+        "android_client_info": {
+          "package_name": "com.tradebro.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717468700039-kfvbu08s43u1dvp3i387tnlnmpv492o0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAghqNqgVeHyR80vNouK0nR5Uaj9nhzME4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717468700039-kfvbu08s43u1dvp3i387tnlnmpv492o0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

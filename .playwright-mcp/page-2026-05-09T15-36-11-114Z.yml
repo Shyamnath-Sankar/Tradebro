@@ -1,0 +1,11 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: 9:41
+      - generic [ref=e8]: ●●●
+    - generic [ref=e9]:
+      - img "tradebro candlestick logo" [ref=e11]
+      - heading "tradebro" [level=1] [ref=e16]
+      - paragraph [ref=e17]: Markets. Analyzed. Instantly.
+      - generic [ref=e21]: 78%
+    - paragraph [ref=e22]: Powered by tradebro AI

@@ -1,0 +1,120 @@
+- main [ref=e3]:
+  - generic [ref=e46]:
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - heading "Good evening, Demo" [level=1] [ref=e50]
+          - paragraph [ref=e51]: What do you want to analyze today?
+        - button "D" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]: D
+      - generic [ref=e54]:
+        - article [ref=e55]:
+          - generic [ref=e56]:
+            - heading "NIFTY" [level=2] [ref=e57]
+            - img [ref=e58]
+          - paragraph [ref=e61]: 22,812.45
+          - paragraph [ref=e62]: +0.84%
+        - article [ref=e63]:
+          - generic [ref=e64]:
+            - heading "SENSEX" [level=2] [ref=e65]
+            - img [ref=e66]
+          - paragraph [ref=e69]: 75,204.18
+          - paragraph [ref=e70]: +0.62%
+        - article [ref=e71]:
+          - generic [ref=e72]:
+            - heading "BTC" [level=2] [ref=e73]
+            - img [ref=e74]
+          - paragraph [ref=e77]: $68,420
+          - paragraph [ref=e78]: "-1.12%"
+        - article [ref=e79]:
+          - generic [ref=e80]:
+            - heading "GOLD" [level=2] [ref=e81]
+            - img [ref=e82]
+          - paragraph [ref=e85]: $2,386
+          - paragraph [ref=e86]: +0.31%
+        - article [ref=e87]:
+          - generic [ref=e88]:
+            - heading "USD/INR" [level=2] [ref=e89]
+            - img [ref=e90]
+          - paragraph [ref=e93]: "83.48"
+          - paragraph [ref=e94]: "-0.08%"
+      - generic [ref=e95]:
+        - button "Scan Chart Take a photo of any chart" [ref=e96] [cursor=pointer]:
+          - img [ref=e97]
+          - heading "Scan Chart" [level=2] [ref=e100]
+          - paragraph [ref=e101]: Take a photo of any chart
+        - button "Upload Chart Import from gallery" [ref=e102] [cursor=pointer]:
+          - img [ref=e103]
+          - heading "Upload Chart" [level=2] [ref=e106]
+          - paragraph [ref=e107]: Import from gallery
+        - button "Ask AI Chat with trading AI" [ref=e108] [cursor=pointer]:
+          - img [ref=e109]
+          - heading "Ask AI" [level=2] [ref=e111]
+          - paragraph [ref=e112]: Chat with trading AI
+        - button "LIVE Live Signals Real-time market signals" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: LIVE
+          - img [ref=e115]
+          - heading "Live Signals" [level=2] [ref=e117]
+          - paragraph [ref=e118]: Real-time market signals
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - heading "Recent Analyses" [level=2] [ref=e121]
+          - button "See All" [ref=e122] [cursor=pointer]
+        - generic [ref=e123]:
+          - button "Reliance Industries RELIANCE • 12 min ago BULLISH Breakout above resistance with improving volume and strong trend continuation." [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - heading "Reliance Industries" [level=3] [ref=e127]
+                - paragraph [ref=e128]: RELIANCE • 12 min ago
+              - generic [ref=e129]: BULLISH
+            - paragraph [ref=e130]: Breakout above resistance with improving volume and strong trend continuation.
+          - button "Tata Motors TATAMOTORS • 1 hr ago NEUTRAL Price is consolidating near moving averages; wait for a directional close." [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]:
+              - generic [ref=e135]:
+                - heading "Tata Motors" [level=3] [ref=e136]
+                - paragraph [ref=e137]: TATAMOTORS • 1 hr ago
+              - generic [ref=e138]: NEUTRAL
+            - paragraph [ref=e139]: Price is consolidating near moving averages; wait for a directional close.
+          - button "Infosys INFY • Yesterday BEARISH Lower highs and weak momentum suggest downside pressure remains active." [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - heading "Infosys" [level=3] [ref=e145]
+                - paragraph [ref=e146]: INFY • Yesterday
+              - generic [ref=e147]: BEARISH
+            - paragraph [ref=e148]: Lower highs and weak momentum suggest downside pressure remains active.
+      - generic [ref=e151]:
+        - heading "Trending Tickers" [level=2] [ref=e152]
+        - generic [ref=e153]:
+          - button "RELIANCE +2.4%" [ref=e154] [cursor=pointer]:
+            - generic [ref=e155]:
+              - generic [ref=e156]: RELIANCE
+              - generic [ref=e158]: +2.4%
+          - button "HDFCBANK -0.9%" [ref=e159] [cursor=pointer]:
+            - generic [ref=e160]:
+              - generic [ref=e161]: HDFCBANK
+              - generic [ref=e163]: "-0.9%"
+          - button "TCS +1.1%" [ref=e164] [cursor=pointer]:
+            - generic [ref=e165]:
+              - generic [ref=e166]: TCS
+              - img [ref=e167]
+              - generic [ref=e169]: +1.1%
+          - button "ADANIENT +3.8%" [ref=e170] [cursor=pointer]:
+            - generic [ref=e171]:
+              - generic [ref=e172]: ADANIENT
+              - generic [ref=e174]: +3.8%
+    - navigation [ref=e175]:
+      - generic [ref=e176]:
+        - button "Home" [ref=e177] [cursor=pointer]:
+          - img [ref=e179]
+          - generic [ref=e182]: Home
+        - button "Markets" [ref=e183] [cursor=pointer]:
+          - img [ref=e185]
+          - generic [ref=e187]: Markets
+        - button "Scan chart" [ref=e188] [cursor=pointer]:
+          - img [ref=e189]
+        - button "History" [ref=e192] [cursor=pointer]:
+          - img [ref=e194]
+          - generic [ref=e197]: History
+        - button "Settings" [ref=e198] [cursor=pointer]:
+          - img [ref=e200]
+          - generic [ref=e201]: Settings

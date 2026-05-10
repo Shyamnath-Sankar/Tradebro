@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">tradebro</string>
+    <string name="title_activity_main">tradebro</string>
+    <string name="package_name">com.tradebro.app</string>
+    <string name="custom_url_scheme">com.tradebro.app</string>
+</resources>
