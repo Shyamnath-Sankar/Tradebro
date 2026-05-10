@@ -11,6 +11,16 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*
+!.env.example
+
+# Local automation/state files
+.playwright-mcp/
+
+# Android secrets/build artifacts
+android/app/google-services.json
+*.keystore
 
 # Editor directories and files
 .vscode/*
